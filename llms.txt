@@ -1,0 +1,15 @@
+# Oyun Makinesi
+
+> Independent mobile game studio making relaxing, offline puzzle games for iPhone. Each game is free, plays offline, needs no account and is available in 11 languages. An optional monthly Remove Ads subscription removes ads between levels.
+
+## Games
+
+- [Combo Cubes: Block Puzzle](https://atafrkn.github.io/oyun-makinesi/combo-cubes/): Combo Cubes is a relaxing block puzzle for iPhone. Place colorful blocks on the board, fill rows and columns to clear them and build combos for a higher score. It has a classic endless mode, an adventure mode with gem goals and a daily challenge, and it plays offline with no account.
+- [Pour Sort: Color Water Puzzle](https://atafrkn.github.io/oyun-makinesi/pour-sort/): Pour Sort is a calm water sort puzzle for iPhone. Tap a tube, then another, to pour colorful water until every glass tube holds a single color. It has hundreds of levels that slowly get harder, hidden-color levels, hints, undo and an extra tube when you are stuck, and it plays offline with no timer.
+- [Arrow Knots: Escape Puzzle](https://atafrkn.github.io/oyun-makinesi/arrow-knots/): Arrow Knots is a calm arrow escape logic puzzle for iPhone. Tap an arrow and it slides out in the direction it points, but only if nothing blocks its way. Clear every arrow to finish the level. Hundreds of levels grow bigger and trickier, with pinch to zoom, hints and three lives per level, and it plays offline.
+
+## Policies
+
+- [Combo Cubes privacy policy](https://atafrkn.github.io/oyun-makinesi/combo-cubes/privacy.html)
+- [Pour Sort privacy policy](https://atafrkn.github.io/oyun-makinesi/pour-sort/privacy.html)
+- [Arrow Knots privacy policy](https://atafrkn.github.io/oyun-makinesi/arrow-knots/privacy.html)
