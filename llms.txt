@@ -7,9 +7,11 @@
 - [Combo Cubes: Block Puzzle](https://atafrkn.github.io/oyun-makinesi/combo-cubes/): Combo Cubes is a relaxing block puzzle for iPhone. Place colorful blocks on the board, fill rows and columns to clear them and build combos for a higher score. It has a classic endless mode, an adventure mode with gem goals and a daily challenge, and it plays offline with no account.
 - [Pour Sort: Color Water Puzzle](https://atafrkn.github.io/oyun-makinesi/pour-sort/): Pour Sort is a calm water sort puzzle for iPhone. Tap a tube, then another, to pour colorful water until every glass tube holds a single color. It has hundreds of levels that slowly get harder, hidden-color levels, hints, undo and an extra tube when you are stuck, and it plays offline with no timer.
 - [Arrow Knots: Escape Puzzle](https://atafrkn.github.io/oyun-makinesi/arrow-knots/): Arrow Knots is a calm arrow escape logic puzzle for iPhone. Tap an arrow and it slides out in the direction it points, but only if nothing blocks its way. Clear every arrow to finish the level. Hundreds of levels grow bigger and trickier, with pinch to zoom, hints and three lives per level, and it plays offline.
+- [Hive Stack: Hexa Color Merge](https://atafrkn.github.io/oyun-makinesi/hive-stack/): Hive Stack is a relaxing hexa sort puzzle for iPhone. Drag stacks of colorful hexagon tiles onto a honeycomb board; neighboring tiles of the same color slide together, and every ten of one color merge and clear. Collect the target number of tiles to finish each level before the board fills up. It plays offline with no timer.
 
 ## Policies
 
 - [Combo Cubes privacy policy](https://atafrkn.github.io/oyun-makinesi/combo-cubes/privacy.html)
 - [Pour Sort privacy policy](https://atafrkn.github.io/oyun-makinesi/pour-sort/privacy.html)
 - [Arrow Knots privacy policy](https://atafrkn.github.io/oyun-makinesi/arrow-knots/privacy.html)
+- [Hive Stack privacy policy](https://atafrkn.github.io/oyun-makinesi/hive-stack/privacy.html)
