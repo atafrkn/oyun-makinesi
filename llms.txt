@@ -1,6 +1,6 @@
 # Oyun Makinesi
 
-> Independent mobile game studio making relaxing, offline puzzle games for iPhone. Each game is free, plays offline, needs no account and is available in 11 languages. An optional monthly Remove Ads subscription removes ads between levels.
+> Independent mobile game studio making relaxing puzzle and strategy games for iPhone. Each game is free, plays offline, needs no account and is available in 11 languages. An optional monthly Remove Ads subscription removes ads between levels.
 
 ## Games
 
@@ -9,6 +9,7 @@
 - [Arrow Knots: Escape Puzzle](https://atafrkn.github.io/oyun-makinesi/arrow-knots/): Arrow Knots is a calm arrow escape logic puzzle for iPhone. Tap an arrow and it slides out in the direction it points, but only if nothing blocks its way. Clear every arrow to finish the level. Hundreds of levels grow bigger and trickier, with pinch to zoom, hints and three lives per level, and it plays offline.
 - [Hive Stack: Hexa Color Merge](https://atafrkn.github.io/oyun-makinesi/hive-stack/): Hive Stack is a relaxing hexa sort puzzle for iPhone. Drag stacks of colorful hexagon tiles onto a honeycomb board; neighboring tiles of the same color slide together, and every ten of one color merge and clear. Collect the target number of tiles to finish each level before the board fills up. It plays offline with no timer.
 - [Penny Pile: Coin Merge Puzzle](https://atafrkn.github.io/oyun-makinesi/penny-pile/): Penny Pile is a relaxing coin sort and merge puzzle for iPhone. Tap Deal to drop coins into eight trays, then move matching coins from tray to tray. Ten coins of the same value merge into a higher coin, all the way up to sparkling galaxy coins. Reach the target coin to clear each level before the trays fill up. It plays offline with no timer.
+- [Fetih: Castle Conquest](https://atafrkn.github.io/oyun-makinesi/fetih/): Fetih is a real-time castle conquest strategy game for iPhone. Train warriors, archers, cavalry, mages, giants and rams in your castles, send them along the roads and pick the right counter for every enemy. Win trophies, open chests, upgrade your cards and conquer eight realms and a 40-stage campaign. Every opponent is computer controlled, so it plays offline with no account.
 
 ## Policies
 
@@ -17,3 +18,4 @@
 - [Arrow Knots privacy policy](https://atafrkn.github.io/oyun-makinesi/arrow-knots/privacy.html)
 - [Hive Stack privacy policy](https://atafrkn.github.io/oyun-makinesi/hive-stack/privacy.html)
 - [Penny Pile privacy policy](https://atafrkn.github.io/oyun-makinesi/penny-pile/privacy.html)
+- [Fetih privacy policy](https://atafrkn.github.io/oyun-makinesi/fetih/privacy.html)
