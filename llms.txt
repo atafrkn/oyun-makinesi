@@ -11,6 +11,7 @@
 - [Penny Pile: Coin Merge Puzzle](https://atafrkn.github.io/oyun-makinesi/penny-pile/): Penny Pile is a relaxing coin sort and merge puzzle for iPhone. Tap Deal to drop coins into eight trays, then move matching coins from tray to tray. Ten coins of the same value merge into a higher coin, all the way up to sparkling galaxy coins. Reach the target coin to clear each level before the trays fill up. It plays offline with no timer.
 - [Fetih: Castle Conquest](https://atafrkn.github.io/oyun-makinesi/fetih/): Fetih is a real-time castle conquest strategy game for iPhone. Train warriors, archers, cavalry, mages, giants and rams in your castles, send them along the roads and pick the right counter for every enemy. Win trophies, open chests, upgrade your cards and conquer eight realms and a 40-stage campaign. Every opponent is computer controlled, so it plays offline with no account.
 - [Vroom Out: Bus Color Puzzle](https://atafrkn.github.io/oyun-makinesi/vroom-out/): Vroom Out is a relaxing color matching puzzle for iPhone. Tap a car, minibus or bus to send it out of the crowded lot to the station, and passengers waiting in line board the vehicle of their own color. A full vehicle leaves and frees its parking spot. Plan the order so the station never gets stuck. It plays offline with no timer.
+- [Tappy Cubes: Arrow Puzzle 3D](https://atafrkn.github.io/oyun-makinesi/tappy-cubes/): Tappy Cubes is a relaxing 3D arrow puzzle for iPhone. Drag to turn a shape built from arrow blocks and tap the blocks to send them flying the way their arrows point. Clear the way, free the cute friend hiding inside and add it to your collection of 32 friends. Rescue levels, ice, locks and bombs keep it fresh, and it plays offline with no timer.
 
 ## Policies
 
@@ -21,3 +22,4 @@
 - [Penny Pile privacy policy](https://atafrkn.github.io/oyun-makinesi/penny-pile/privacy.html)
 - [Fetih privacy policy](https://atafrkn.github.io/oyun-makinesi/fetih/privacy.html)
 - [Vroom Out privacy policy](https://atafrkn.github.io/oyun-makinesi/vroom-out/privacy.html)
+- [Tappy Cubes privacy policy](https://atafrkn.github.io/oyun-makinesi/tappy-cubes/privacy.html)
