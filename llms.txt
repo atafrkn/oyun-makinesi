@@ -15,6 +15,7 @@
 - [Pastry Tiles: Triple Match](https://atafrkn.github.io/oyun-makinesi/pastry-tiles/): Pastry Tiles is a relaxing triple match puzzle for iPhone set in a little pastry shop. Tap the cookie tiles, bring three of the same together on the tray and clear the whole stack before the seven slots fill up. Every five levels a new treat joins your display, with 24 to collect. It plays offline with no timer.
 - [Potion Goods: Triple Sort](https://atafrkn.github.io/oyun-makinesi/potion-goods/): Potion Goods is a relaxing goods sorting puzzle for iPhone set in an owl's little potion shop. Move potions, crystals and mushrooms between the shelves, bring three of the same together on one shelf and clear them all. Every five levels a new treasure joins your collection, with 24 to find. It plays offline with no timer.
 - [Saw Jam: Color Block Puzzle](https://atafrkn.github.io/oyun-makinesi/saw-jam/): Saw Jam is a relaxing color block puzzle for iPhone set in a wooden toy workshop. Slide the painted wooden blocks to the exits of their own color, where a saw cuts them, and clear the whole board. Every level paints a little more of a wooden toy, and every five levels a finished toy joins your collection, with 24 to make. The timer only affects your stars, and it plays offline.
+- [Saucer Squad: Pixel Shooter](https://atafrkn.github.io/oyun-makinesi/saucer-squad/): Saucer Squad is a color puzzle for iPhone set in space. Tap a flying saucer and it circles a pixel picture, beaming up cubes of its own color. Pick the right order, keep your 5 waiting spots free and clear the whole picture. Every level has its own picture, and each one you clear joins your gallery. There are no lives to lose, every level can be solved without boosts, and it plays offline.
 
 ## Policies
 
@@ -29,3 +30,4 @@
 - [Pastry Tiles privacy policy](https://atafrkn.github.io/oyun-makinesi/pastry-tiles/privacy.html)
 - [Potion Goods privacy policy](https://atafrkn.github.io/oyun-makinesi/potion-goods/privacy.html)
 - [Saw Jam privacy policy](https://atafrkn.github.io/oyun-makinesi/saw-jam/privacy.html)
+- [Saucer Squad privacy policy](https://atafrkn.github.io/oyun-makinesi/saucer-squad/privacy.html)
