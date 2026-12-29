@@ -17,6 +17,7 @@
 - [Saw Jam: Color Block Puzzle](https://atafrkn.github.io/oyun-makinesi/saw-jam/): Saw Jam is a relaxing color block puzzle for iPhone set in a wooden toy workshop. Slide the painted wooden blocks to the exits of their own color, where a saw cuts them, and clear the whole board. Every level paints a little more of a wooden toy, and every five levels a finished toy joins your collection, with 24 to make. The timer only affects your stars, and it plays offline.
 - [Saucer Squad: Pixel Shooter](https://atafrkn.github.io/oyun-makinesi/saucer-squad/): Saucer Squad is a color puzzle for iPhone set in space. Tap a flying saucer and it circles a pixel picture, beaming up cubes of its own color. Pick the right order, keep your 5 waiting spots free and clear the whole picture. Every level has its own picture, and each one you clear joins your gallery. There are no lives to lose, every level can be solved without boosts, and it plays offline.
 - [Moon Dunes: Sand Block Puzzle](https://atafrkn.github.io/oyun-makinesi/moon-dunes/): Moon Dunes is a relaxing sand block puzzle for iPhone. Drag a block onto the board and it crumbles into flowing sand. Connect the left wall to the right wall with one color and that sand pours into a glass bottle, layer by layer. Full bottles join your moonlit shelf as your own sand art. There is no timer and no lives to lose, and it plays offline.
+- [Bolt Buddies: Screw Puzzle 3D](https://atafrkn.github.io/oyun-makinesi/bolt-buddies/): Bolt Buddies is a relaxing 3D screw puzzle for iPhone. Turn a toy with your finger, unscrew the colorful bolts and send them to the box of the same color. When a part loses its last screw, it falls off and shows what is behind it. Finish the toy and it joins your shelf; repair it three times and it turns to gold. There is no timer and no lives to lose, an unfinished level waits for you, and it plays offline.
 
 ## Policies
 
@@ -33,3 +34,4 @@
 - [Saw Jam privacy policy](https://atafrkn.github.io/oyun-makinesi/saw-jam/privacy.html)
 - [Saucer Squad privacy policy](https://atafrkn.github.io/oyun-makinesi/saucer-squad/privacy.html)
 - [Moon Dunes privacy policy](https://atafrkn.github.io/oyun-makinesi/moon-dunes/privacy.html)
+- [Bolt Buddies privacy policy](https://atafrkn.github.io/oyun-makinesi/bolt-buddies/privacy.html)
